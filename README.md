@@ -1,0 +1,1 @@
+-> Learnt about axios just started , so just created this short exercise project.
